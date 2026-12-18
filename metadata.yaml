@@ -1,0 +1,6 @@
+homepage: "https://cookiebar.eu/integracie/google-tag-manager?lang=en"
+documentation: "https://cookiebar.eu/google-consent-mode/dokumentacia?lang=en"
+versions:
+  # Latest version
+  - sha: 2c579f711fea893738d78a462ddbb3b65d8e9da9
+    changeNotes: Initial release. Default consent per region, the stored choice applied right away, every later choice passed to Google tags, basic and advanced consent mode.
