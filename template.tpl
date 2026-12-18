@@ -124,14 +124,14 @@ ___TEMPLATE_PARAMETERS___
     "selectItems": [
       {
         "value": "basic",
-        "displayValue": "Basic – the banner blocks Google tags until consent"
+        "displayValue": "Basic – Google tags wait for consent (set consent checks on them)"
       },
       {
         "value": "advanced",
         "displayValue": "Advanced – Google tags load and send cookieless pings until consent"
       }
     ],
-    "help": "Basic consent mode blocks Google tags before consent. Advanced consent mode lets Google tags load before consent with denied consent states. See https://cookiebar.eu/google-consent-mode/dokumentacia"
+    "help": "Basic: Google tags must not fire before consent. In each Google tag set Consent Settings → Require additional consent (analytics_storage for Google Analytics, ad_storage for Google Ads) and fire tags that run on page load with the Custom Event cookiebar_consent, once per page. Advanced: Google tags keep their usual triggers and send cookieless pings until consent. Guide: https://cookiebar.eu/integracie/google-tag-manager?lang=en"
   },
   {
     "type": "CHECKBOX",
